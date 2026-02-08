@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabes Motorsport</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <h1>Gabes Motorsport</h1>
+    </div>
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#marketplace">Marketplace</a></li>
+        <li><a href="#signup">Sign Up</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="hero-content" id="hero">
+        <h1>Find Your Perfect Car Today</h1>
+        <a href="#registration">Register here</a>
+    </section>
+
+    <section class="Marketplace-content" id="marketplace">
+        <div id="vehicle-list"></div>
+    </section>
+
+    <h1 id="signup">SIGN UP HERE</h1>
+
+    <section class="Registration-content" id="registration">
+        <form id="signupForm">
+            <label for="fname">First Name</label><br>
+            <input type="text" id="fname" required><br><br>
+
+            <label for="lname">Last Name</label><br>
+            <input type="text" id="lname" required><br><br>
+
+            <label for="Pnum">Phone Number</label><br>
+            <input type="tel" id="Pnum" pattern="[0-9]{10}" required><br><br>
+
+            <label for="Email">Email</label><br>
+            <input type="email" id="Email" required><br><br>
+
+            <label for="Pass">Password</label><br>
+            <input type="password" id="Pass" minlength="8" required><br><br>
+
+            <input type="checkbox" id="privacy" required>
+            <label for="privacy">
+                I agree to the <a href="#privacy-policy">Privacy Policy</a>
+            </label><br><br>
+
+            <input type="submit" value="Sign Up" id="submit">
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div id="privacy-policy" class="footer">
+        <h1>Privacy Policy</h1>
+        <p>
+            In compliance with Kenya's Data Protection Act 2019, we collect minimal
+            personal data for account management only.
+            Contact us at
+            <a href="mailto:info@GabesMotorsport.ke">info@GabesMotorsport.ke</a>
+        </p>
+    </div>
+    <div id="copyright">
+        <p>&copy; 2026 Gabes Motorsport. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
